@@ -1,0 +1,14 @@
+# 100% Free Render Blueprint ($0 / No Credit Card Required)
+# Note: Uses 'plan: free' with NO paid disks or add-ons so Render never asks for a card.
+services:
+  - type: web
+    name: mma-sch-bus-1
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 22.14.0
